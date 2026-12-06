@@ -12,6 +12,13 @@ Git history and on the `main` branch up to v0.2. This version has no generator o
 through vanilla's own terrain settings, so the mountains stand in vanilla's mountain country, with
 vanilla's biomes, rivers, caves and structures. It applies to the normal world type; there is nothing to pick.
 
+## Before and after
+
+The same ground with and without the mod: seed 2089824661498644259, looking north over x 380 z 1286.
+Drawn from the blocks the game generated on a test server (not a game screenshot).
+
+![The same stretch of land in vanilla and with Atlas Mountains 0.6.3](docs/before-after.png)
+
 ## What it changes
 
 In vanilla's mountain country (where its peak and slope biomes are: its two lowest bands of
