@@ -12,6 +12,13 @@ snow-capped ranges. Everything else in the world stays vanilla.
 
 ![Three snow-capped peaks over green foothills, in the game](docs/atlas-mountains-2.png)
 
+## Before and after
+
+The same ground with and without the mod: seed 2089824661498644259, looking north over x 380 z 1286.
+Drawn from the blocks the game generated on a test server (not a game screenshot).
+
+![The same stretch of land in vanilla and with Atlas Mountains 0.6.3](docs/before-after.png)
+
 ## Features
 
 - **Mountains shaped by erosion.** Each mountain is formed as a whole, from the valley floor to
